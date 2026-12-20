@@ -14,6 +14,7 @@ ENTRY = "Wrong meeting, full confidence: I asked two questions, took 38 minutes 
 
 
 def main() -> None:
+    # Gate checks, re-verified on every run before writing the entry.
     assert "\n" not in ENTRY and "\r" not in ENTRY, "entry must be a single line"
     assert 1 <= len(ENTRY) <= 150, f"entry must be 1-150 characters, got {len(ENTRY)}"
     assert len(ENTRY.split()) <= 20, f"entry must be at most 20 words, got {len(ENTRY.split())}"
